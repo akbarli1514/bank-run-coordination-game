@@ -1,0 +1,4 @@
+mechanism,lam,e,h,R,L,r1,r2,n_star,u_wait_lambda,u_run_lambda,u_wait_one,u_run_one,good_equilibrium,panic_equilibrium
+baseline,0.4,0.08,0.18,1.5,0.65,1.0,1.15,0.6029411111111111,1.058,0.92,0.0,0.7130000000000001,1,1
+deposit_insurance,0.4,0.08,0.18,1.5,0.65,1.0,1.15,,1.058,0.92,1.058,0.92,1,0
+suspension,0.4,0.08,0.18,1.5,0.65,1.0,1.15,,1.058,0.92,1.058,1.058,1,0
